@@ -1,0 +1,9 @@
+node_modules/
+.env
+dist/
+src/generated/
+.agents/
+.claude/
+.cursor/
+.devin/
+uploads/
